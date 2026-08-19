@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Presentation Coach</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎤 AI Presentation Coach</h1>
+        <p>Practice your presentation and improve your speaking skills</p>
+    </header>
+
+    <main>
+
+        <!-- Topic -->
+        <section class="card">
+
+            <h2>📌 Presentation Topic</h2>
+
+            <input
+                type="text"
+                id="topic"
+                placeholder="Example: Artificial Intelligence"
+            >
+
+        </section>
+
+
+        <!-- Recording -->
+        <section class="card">
+
+            <h2>🎙️ Presentation Recorder</h2>
+
+            <div class="timer" id="timer">
+                00:00
+            </div>
+
+            <div class="status" id="status">
+                Click Start to begin your presentation
+            </div>
+
+            <div class="buttons">
+
+                <button
+                    id="startBtn"
+                    class="start"
+                    onclick="startPresentation()">
+                    🎙️ Start
+                </button>
+
+                <button
+                    id="stopBtn"
+                    class="stop"
+                    onclick="stopPresentation()"
+                    disabled>
+                    ⏹ Stop
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Transcript -->
+        <section class="card">
+
+            <h2>📝 Transcript</h2>
+
+            <div
+                id="transcript"
+                class="transcript">
+                Your speech will appear here...
+            </div>
+
+        </section>
+
+
+        <!-- Results -->
+        <section class="card">
+
+            <h2>📊 Presentation Analysis</h2>
+
+            <div class="results">
+
+                <div class="result">
+                    <span>⏱️ Duration</span>
+                    <strong id="duration">0 sec</strong>
+                </div>
+
+                <div class="result">
+                    <span>📝 Words</span>
+                    <strong id="wordCount">0</strong>
+                </div>
+
+                <div class="result">
+                    <span>🗣️ Speaking Speed</span>
+                    <strong id="wpm">0 WPM</strong>
+                </div>
+
+                <div class="result">
+                    <span>🚫 Filler Words</span>
+                    <strong id="fillerCount">0</strong>
+                </div>
+
+                <div class="result">
+                    <span>⭐ Score</span>
+                    <strong id="score">0 / 100</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Filler words -->
+        <section class="card">
+
+            <h2>🚫 Filler Word Analysis</h2>
+
+            <div id="fillerDetails">
+                No analysis yet.
+            </div>
+
+        </section>
+
+
+        <!-- Feedback -->
+        <section class="card">
+
+            <h2>🤖 AI Presentation Feedback</h2>
+
+            <div id="feedback">
+                Complete your presentation to receive feedback.
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>AI Presentation Coach © 2026</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
